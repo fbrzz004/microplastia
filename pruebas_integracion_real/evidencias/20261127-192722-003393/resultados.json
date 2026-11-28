@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-11-27T19:27:22-05:00",
+  "panel": "http://localhost:4200",
+  "api": "http://127.0.0.1:8000/api/v1",
+  "casos": [
+    {
+      "id": "INT-01",
+      "titulo": "Inicio de sesión administrativo",
+      "metodo": "POST",
+      "ruta": "/auth/login",
+      "estado": "Aprobada",
+      "observado": "FastAPI aceptó la cuenta administrativa activa. Angular abrió /dashboard después de recibir la sesión.",
+      "http": 200,
+      "imagen": "INT-01.png"
+    },
+    {
+      "id": "INT-02",
+      "titulo": "Indicadores del Dashboard",
+      "metodo": "GET",
+      "ruta": "/admin/dashboard",
+      "estado": "Aprobada",
+      "observado": "Coincidencia entre el JSON y las tres tarjetas. Muestras analizadas: 149. Partículas detectadas: 1585. Usuarios registrados: 96.",
+      "http": 200,
+      "imagen": "INT-02.png"
+    },
+    {
+      "id": "INT-03",
+      "titulo": "Listado de muestras",
+      "metodo": "GET",
+      "ruta": "/admin/muestras",
+      "estado": "Aprobada",
+      "observado": "FastAPI devolvió 143 registros. La fila ID #235 coincide con el JSON. Valor mostrado: 27 partículas.",
+      "http": 200,
+      "imagen": "INT-03.png",
+      "registros_api": 143
+    },
+    {
+      "id": "INT-04",
+      "titulo": "Listado de usuarios",
+      "metodo": "GET",
+      "ruta": "/admin/usuarios",
+      "estado": "Aprobada",
+      "observado": "FastAPI devolvió 96 registros. La fila ID #1 coincide con el JSON. Valor mostrado: Activo.",
+      "http": 200,
+      "imagen": "INT-04.png",
+      "registros_api": 96
+    }
+  ]
+}
